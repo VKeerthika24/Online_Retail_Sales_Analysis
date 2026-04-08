@@ -16,16 +16,26 @@ Database Tables
 Key Tasks & Outputs
 
 Top-Selling Products
-![Top Selling Products](images/Top_selling_products.png)
+<p align="center">
+  <img src="images/Top_selling_products.png" width="600"/>
+</p>
 
 Most Valuable Customers
-![Most Valuable Customers](images/most_valuable_customer.png)
+<p align="center">
+  <img src="images/most_valuable_customer.png" width="600"/>
+</p>
 
 Monthly Revenue
-![Monthly Revenue](images/monthly_revenue.png)
+<p align="center">
+  <img src="images/monthly_revenue.png" width="600"/>
+</p>
 
 Category-wise Sales Analysis
-![Category-wise Sales](images/category_wise_sales_analysis.png)
+<p align="center">
+  <img src="images/category_wise_sales_analysis.png" width="600"/>
+</p>
 
 Inactive Customers
-![Inactive Customers](images/inactive_customers.png)
+<p align="center">
+  <img src="images/inactive_customers.png" width="600"/>
+</p>
